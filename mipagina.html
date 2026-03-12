@@ -1,0 +1,257 @@
+
+   <!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Antojitos Dora - Menú</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+  body {
+    margin: 0;
+    background-color: #000;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  header {
+    background-color: #111;
+    padding: 20px;
+    text-align: center;
+    position: relative;
+    color: #FFD700;
+    font-weight: 900;
+    font-size: 2.5rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+  }
+
+  header::before,
+  header::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    width: 80px;
+    height: 4px;
+    background: #FFD700;
+    transform: translateY(-50%);
+  }
+  header::before {
+    left: 20px;
+  }
+  header::after {
+    right: 20px;
+  }
+
+  main {
+    max-width: 900px;
+    margin: 30px auto 60px;
+    padding: 0 15px;
+  }
+
+  h1 {
+    text-align: center;
+    color: #FFD700;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+  }
+
+  .menu-grid {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .menu-section {
+    flex: 1 1 300px;
+    margin-bottom: 40px;
+    text-align: center;
+  }
+
+  h2.section-title {
+    color: #FFD700;
+    border-bottom: 3px solid #FFD700;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  .section-img {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 15px #FFD700aa;
+  }
+
+  ul.product-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 320px;
+    text-align: left;
+  }
+
+  li.product-item {
+    border-bottom: 1px solid #222;
+    padding: 12px 0;
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+    font-size: 1.1rem;
+  }
+
+  li.product-item:last-child {
+    border-bottom: none;
+  }
+
+  .btn-pedido {
+    display: inline-block;
+    margin-top: 10px;
+    background: #FFD700;
+    color: #000;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 8px 22px;
+    border-radius: 25px;
+    transition: background 0.3s;
+    font-size: 1rem;
+  }
+
+  .btn-pedido:hover {
+    background: #e6c200;
+  }
+
+  footer {
+    background-color: #111;
+    border-top: 3px solid #FFD700;
+    padding: 20px 15px;
+  }
+
+  footer div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    color: #FFD700;
+    font-weight: 700;
+    font-size: 1rem;
+  }
+
+  footer a {
+    color: #FFD700;
+    text-decoration: none;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+  }
+
+  @media (max-width: 700px) {
+    .menu-grid {
+      flex-direction: column;
+      gap: 30px;
+    }
+    ul.product-list {
+      max-width: 100%;
+    }
+    footer div {
+      flex-direction: column;
+      gap: 12px;
+      font-size: 0.9rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>Antojitos Dora</header>
+
+<main>
+  <h1>Nuestro Menú</h1>
+
+  <div class="menu-grid">
+
+    <!-- Hamburguesas -->
+    <section class="menu-section">
+      <img class="section-img" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80" alt="Hamburguesa con papas" />
+      <h2 class="section-title">Hamburguesas</h2>
+      <ul class="product-list">
+        <li class="product-item"><span>Hamburguesa Sencilla</span><span>$60</span></li>
+        <li class="product-item"><span>Hamburguesa c/Papas</span><span>$80</span></li>
+        <li class="product-item"><span>Hamburguesa Doble</span><span>$100</span></li>
+        <li class="product-item"><span>Hamburguesa Doble c/Papas</span><span>$120</span></li>
+      </ul>
+      <a href="https://wa.me/528443612036?text=Quiero%20una%20Hamburguesa" class="btn-pedido" target="_blank">Pedir Hamburguesa</a>
+    </section>
+
+    <!-- Burritos -->
+    <section class="menu-section">
+      <img class="section-img" src="burrito.jpg" />
+      <h2 class="section-title">Burritos</h2>
+      <ul class="product-list">
+        <li class="product-item"><span>Picadillo</span><span>$50</span></li>
+        <li class="product-item"><span>Deshebrada</span><span>$50</span></li>
+        <li class="product-item"><span>Queso Rajas</span><span>$50</span></li>
+        <li class="product-item"><strong>Chicharrón Verde</strong><span><strong>$70</strong></span></li>
+        <li class="product-item"><strong>Chicharrón Prensado</strong><span><strong>$70</strong></span></li>
+      </ul>
+      <a href="https://wa.me/528443612036?text=Quiero%20un%20Burrito" class="btn-pedido" target="_blank">Pedir Burrito</a>
+    </section>
+
+    <!-- Hot Dogs -->
+    <section class="menu-section">
+      <img class="section-img" src="hotdogs.jpg" alt="hotdogs.jpg" />
+      <h2 class="section-title">Hot Dogs</h2>
+      <ul class="product-list">
+        <li class="product-item"><span>Hot Dog Chico</span><span>$30</span></li>
+        <li class="product-item"><span>Hot Dog Mediano</span><span>$40</span></li>
+        <li class="product-item"><span>Hot Dog Jumbo</span><span>$50</span></li>
+        <li class="product-item"><span>Orden de Papas</span><span>$50</span></li>
+      </ul>
+      <a href="https://wa.me/528443612036?text=Quiero%20un%20Hot%20Dog" class="btn-pedido" target="_blank">Pedir Hot Dog</a>
+    </section>
+
+    <!-- Gorditas -->
+    <section class="menu-section">
+      <img class="section-img" src="gorditas.jpg">
+      <h2 class="section-title">Gorditas</h2>
+      <ul class="product-list">
+        <li class="product-item"><span>Picadillo</span><span>$20</span></li>
+        <li class="product-item"><span>Deshebrada</span><span>$20</span></li>
+        <li class="product-item"><span>Queso Rajas</span><span>$20</span></li>
+        <li class="product-item"><span>Discada</span><span>$20</span></li>
+        <li class="product-item"><span>Asado</span><span>$20</span></li>
+        <li class="product-item"><span>Queso</span><span>$20</span></li>
+        <li class="product-item"><span>Chicharrón Verde</span><span>$20</span></li>
+        <li class="product-item"><span>Chicharrón Prensado</span><span>$22</span></li>
+      </ul>
+      <a href="https://wa.me/528443612036?text=Quiero%20una%20Gordita" class="btn-pedido" target="_blank">Pedir Gordita</a>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div>
+    <div>
+      📍 <a href="https://www.google.com/maps/search/?api=1&query=Blvd.+Otilio+Zurdo+Galvan+312" target="_blank">Blvd. Otilio Zurdo Galvan #312</a>
+    </div>
+    <div>
+      📞 <a href="tel:+528443612036">844 361 2036</a>
+    </div>
+    <div>
+      🕒 <strong>Horarios:</strong><br />
+      Vie: 1:00pm - 11:00pm<br />
+      Sáb-Dom: 6:00pm - 11:00pm
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
